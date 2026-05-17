@@ -1,0 +1,16 @@
+{
+  "name": "@dana-whisper/utils",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared utility functions",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@dana-whisper/types": "workspace:*"
+  }
+}

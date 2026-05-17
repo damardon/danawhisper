@@ -1,0 +1,13 @@
+{
+  "version": "5",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1778872988820,
+      "tag": "0000_calm_psynapse",
+      "breakpoints": true
+    }
+  ]
+}

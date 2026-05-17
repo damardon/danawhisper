@@ -1,0 +1,13 @@
+packages:
+  - 'apps/*'
+  - 'backend/services/*'
+  - 'backend/shared/*'
+allowBuilds:
+  better-sqlite3: true
+  bufferutil: true
+  electron: true
+  es5-ext: true
+  esbuild: true
+  utf-8-validate: true
+
+# Made with Bob
